@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Painel de Gestão Pública</title>
+    <link rel="stylesheet" href="estilo.css">
+</head>
+<body>
+    <header>
+        <h1>Painel de Gestão Pública</h1>
+        <p>Visualização de Servidores, Projetos e Contratos</p>
+    </header>
+
+    <nav class="abas">
+        <button class="btn-aba ativo" data-tabela="servidores">Servidores (20)</button>
+        <button class="btn-aba" data-tabela="projetos">Projetos (10)</button>
+        <button class="btn-aba" data-tabela="contratos">Contratos (12)</button>
+        <button class="btn-aba" data-tabela="unidades">Unidades (6)</button>
+    </nav>
+
+    <main>
+        <section class="controles">
+            <input type="text" id="campo-busca" placeholder="Filtrar por nome, sigla, código ou objeto...">
+            <span id="contador-registros">Exibindo registros</span>
+        </section>
+
+        <section class="tabela-container">
+            <table id="tabela-dados">
+                <thead id="cabecalho-tabela"></thead>
+                <tbody id="corpo-tabela"></tbody>
+            </table>
+        </section>
+    </main>
+
+    <footer>
+        <p>Ambiente de Estudos para Concursos • HTML5 + CSS3 + TypeScript</p>
+    </footer>
+
+    <!-- O navegador carrega o arquivo JS gerado a partir do app.ts -->
+    <script src="app.js"></script>
+</body>
+</html>
