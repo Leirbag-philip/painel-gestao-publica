@@ -1,0 +1,70 @@
+{
+  "version": 1.1,
+  "tags": [
+    {
+      "name": "html",
+      "description": "Representa a raiz (elemento de nível superior) de um documento HTML. Todos os outros elementos devem ser descendentes deste elemento.",
+      "references": [{ "name": "Referência MDN (PT-BR)", "url": "https://developer.mozilla.org/pt-BR/docs/Web/HTML/Element/html" }]
+    },
+    {
+      "name": "head",
+      "description": "Contém informações legíveis por máquina (metadados) sobre o documento, como título, scripts e folhas de estilo.",
+      "references": [{ "name": "Referência MDN (PT-BR)", "url": "https://developer.mozilla.org/pt-BR/docs/Web/HTML/Element/head" }]
+    },
+    {
+      "name": "meta",
+      "description": "Representa vários tipos de metadados que não podem ser expressos usando os elementos title, base, link, style e script.",
+      "references": [{ "name": "Referência MDN (PT-BR)", "url": "https://developer.mozilla.org/pt-BR/docs/Web/HTML/Element/meta" }]
+    },
+    {
+      "name": "link",
+      "description": "Especifica as relações entre o documento atual e um recurso externo (mais usado para vincular folhas de estilo CSS).",
+      "references": [{ "name": "Referência MDN (PT-BR)", "url": "https://developer.mozilla.org/pt-BR/docs/Web/HTML/Element/link" }]
+    },
+    {
+      "name": "body",
+      "description": "Representa todo o conteúdo visível de um documento HTML. Só pode haver um elemento body por documento.",
+      "references": [{ "name": "Referência MDN (PT-BR)", "url": "https://developer.mozilla.org/pt-BR/docs/Web/HTML/Element/body" }]
+    },
+    {
+      "name": "header",
+      "description": "Representa um grupo de suporte introdutório ou navegacional (cabeçalho da página ou de uma seção).",
+      "references": [{ "name": "Referência MDN (PT-BR)", "url": "https://developer.mozilla.org/pt-BR/docs/Web/HTML/Element/header" }]
+    },
+    {
+      "name": "h1",
+      "description": "Representa o título principal de seção (nível 1, o mais importante da hierarquia).",
+      "references": [{ "name": "Referência MDN (PT-BR)", "url": "https://developer.mozilla.org/pt-BR/docs/Web/HTML/Element/Heading_Elements" }]
+    },
+    {
+      "name": "nav",
+      "description": "Representa uma seção de uma página que aponta para outras páginas ou para outras áreas da mesma página (menu/abas de navegação).",
+      "references": [{ "name": "Referência MDN (PT-BR)", "url": "https://developer.mozilla.org/pt-BR/docs/Web/HTML/Element/nav" }]
+    },
+    {
+      "name": "button",
+      "description": "Representa um botão clicável, usado para submeter formulários ou acionar ações na interface via JavaScript/TypeScript.",
+      "references": [{ "name": "Referência MDN (PT-BR)", "url": "https://developer.mozilla.org/pt-BR/docs/Web/HTML/Element/button" }]
+    },
+    {
+      "name": "section",
+      "description": "Representa uma seção genérica independente contida em um documento HTML.",
+      "references": [{ "name": "Referência MDN (PT-BR)", "url": "https://developer.mozilla.org/pt-BR/docs/Web/HTML/Element/section" }]
+    },
+    {
+      "name": "table",
+      "description": "Representa dados tabulares — informações apresentadas em uma tabela bidimensional composta por linhas e colunas.",
+      "references": [{ "name": "Referência MDN (PT-BR)", "url": "https://developer.mozilla.org/pt-BR/docs/Web/HTML/Element/table" }]
+    },
+    {
+      "name": "input",
+      "description": "Usado para criar controles interativos para formulários web a fim de receber dados do usuário (como caixas de texto e busca).",
+      "references": [{ "name": "Referência MDN (PT-BR)", "url": "https://developer.mozilla.org/pt-BR/docs/Web/HTML/Element/input" }]
+    },
+    {
+      "name": "script",
+      "description": "Usado para incluir ou referenciar um código executável (como o arquivo app.js gerado pelo TypeScript).",
+      "references": [{ "name": "Referência MDN (PT-BR)", "url": "https://developer.mozilla.org/pt-BR/docs/Web/HTML/Element/script" }]
+    }
+  ]
+}
